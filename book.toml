@@ -8,8 +8,8 @@ description = "Programming Languages Group – University of Freiburg"
 
 [output.html]
 theme = "theme"
-default-theme = "light"
-preferred-dark-theme = "dark"
+default-theme = "unilight"
+preferred-dark-theme = "unidark"
 smart-punctuation = true
 mathjax-support = true
 no-section-label = true
