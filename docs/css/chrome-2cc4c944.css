@@ -799,3 +799,104 @@ html:not(.js) .sidebar-resize-handle {
 .chapter > li.chapter-item:empty {
     display: none;
 }
+
+/* ------------------------------------------------------------------------
+   Unilight / Unidark extras: logo in the menu bar, JetBrains Mono headings,
+   code on the palette background. Colours live in variables.css. The plain
+   Light/Dark themes keep the text title.
+   ------------------------------------------------------------------------ */
+
+.menu-logo, .menu-subtitle { display: none; }
+
+:is(.unilight, .unidark) .menu-title-text { display: none; }
+
+:is(.unilight, .unidark) .menu-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-weight: 400;
+    font-size: 1.6rem;
+}
+
+:is(.unilight, .unidark) .menu-logo {
+    display: flex;
+    align-items: center;
+    height: var(--menu-bar-height);
+    flex-shrink: 0;
+}
+
+.menu-logo img {
+    height: var(--menu-bar-img-height);
+    width: auto;
+}
+
+:is(.unilight, .unidark) .menu-subtitle {
+    display: inline;
+    font-family: var(--mono-font);
+    font-size: 1.35rem;
+    color: var(--icons);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media only screen and (max-width: 700px) {
+    :is(.unilight, .unidark) .menu-subtitle { display: none; }
+}
+
+/* show the logo that matches the theme (menu bar and home page) */
+.logo-dark { display: none !important; }
+:is(.dark, .unidark, .navy, .coal, .ayu) .logo-light { display: none !important; }
+:is(.dark, .unidark, .navy, .coal, .ayu) .logo-dark { display: block !important; }
+
+/* headings echo the wordmark */
+:is(.unilight, .unidark) .content :is(h1, h2, h3, h4) {
+    font-family: var(--mono-font);
+    font-weight: 500;
+    color: var(--heading-fg);
+    letter-spacing: -0.01em;
+}
+
+:is(.unilight, .unidark) .content :is(h1, h2, h3, h4) a.header {
+    color: inherit;
+}
+
+/* the one place green is used: the bar under page titles */
+:is(.unilight, .unidark) .content h1 {
+    border-block-end: 3px solid var(--uni-gruen);
+    padding-block-end: 0.2em;
+    display: inline-block;
+}
+
+:is(.unilight, .unidark) :is(pre > code.hljs, code.hljs, .hljs) {
+    background: var(--code-bg) !important;
+}
+
+:is(.unilight, .unidark) .content a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* dark: links are white, so keep a quiet underline to tell them apart */
+.unidark .content a {
+    text-decoration: underline;
+    text-decoration-color: #5D6BAD;
+    text-underline-offset: 3px;
+}
+.unidark .content a.header { text-decoration: none; }
+
+:is(.unilight, .unidark) .chapter li a.active {
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 var(--sidebar-active);
+    padding-inline-start: 8px;
+}
+
+/* large logo at the bottom of the home page */
+.home-logo {
+    display: flex;
+    justify-content: center;
+    margin-block: 4em 2em;
+}
+.home-logo img {
+    width: min(520px, 80%);
+    height: auto;
+}
