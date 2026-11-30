@@ -808,9 +808,9 @@ html:not(.js) .sidebar-resize-handle {
 
 .menu-logo, .menu-subtitle { display: none; }
 
-:is(.unilight, .unidark) .menu-title-text { display: none; }
+:is(.unilight, .unidark, .univerylight, .univerydark) .menu-title-text { display: none; }
 
-:is(.unilight, .unidark) .menu-title {
+:is(.unilight, .unidark, .univerylight, .univerydark) .menu-title {
     display: flex;
     align-items: center;
     gap: 14px;
@@ -818,7 +818,7 @@ html:not(.js) .sidebar-resize-handle {
     font-size: 1.6rem;
 }
 
-:is(.unilight, .unidark) .menu-logo {
+:is(.unilight, .unidark, .univerylight, .univerydark) .menu-logo {
     display: flex;
     align-items: center;
     height: var(--menu-bar-height);
@@ -830,7 +830,7 @@ html:not(.js) .sidebar-resize-handle {
     width: auto;
 }
 
-:is(.unilight, .unidark) .menu-subtitle {
+:is(.unilight, .unidark, .univerylight, .univerydark) .menu-subtitle {
     display: inline;
     font-family: var(--mono-font);
     font-size: 1.35rem;
@@ -840,51 +840,51 @@ html:not(.js) .sidebar-resize-handle {
 }
 
 @media only screen and (max-width: 700px) {
-    :is(.unilight, .unidark) .menu-subtitle { display: none; }
+    :is(.unilight, .unidark, .univerylight, .univerydark) .menu-subtitle { display: none; }
 }
 
 /* show the logo that matches the theme (menu bar and home page) */
 .logo-dark { display: none !important; }
-:is(.dark, .unidark, .navy, .coal, .ayu) .logo-light { display: none !important; }
-:is(.dark, .unidark, .navy, .coal, .ayu) .logo-dark { display: block !important; }
+:is(.dark, .unidark, .univerydark, .navy, .coal, .ayu) .logo-light { display: none !important; }
+:is(.dark, .unidark, .univerydark, .navy, .coal, .ayu) .logo-dark { display: block !important; }
 
 /* headings echo the wordmark */
-:is(.unilight, .unidark) .content :is(h1, h2, h3, h4) {
+:is(.unilight, .unidark, .univerylight, .univerydark) .content :is(h1, h2, h3, h4) {
     font-family: var(--mono-font);
     font-weight: 500;
     color: var(--heading-fg);
     letter-spacing: -0.01em;
 }
 
-:is(.unilight, .unidark) .content :is(h1, h2, h3, h4) a.header {
+:is(.unilight, .unidark, .univerylight, .univerydark) .content :is(h1, h2, h3, h4) a.header {
     color: inherit;
 }
 
 /* the one place green is used: the bar under page titles */
-:is(.unilight, .unidark) .content h1 {
+:is(.unilight, .unidark, .univerylight, .univerydark) .content h1 {
     border-block-end: 3px solid var(--uni-gruen);
     padding-block-end: 0.2em;
     display: inline-block;
 }
 
-:is(.unilight, .unidark) :is(pre > code.hljs, code.hljs, .hljs) {
+:is(.unilight, .unidark, .univerylight, .univerydark) :is(pre > code.hljs, code.hljs, .hljs) {
     background: var(--code-bg) !important;
 }
 
-:is(.unilight, .unidark) .content a:hover {
+:is(.unilight, .unidark, .univerylight, .univerydark) .content a:hover {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
 /* dark: links are white, so keep a quiet underline to tell them apart */
-.unidark .content a {
+.unidark .content a, .univerydark .content a {
     text-decoration: underline;
     text-decoration-color: #5D6BAD;
     text-underline-offset: 3px;
 }
-.unidark .content a.header { text-decoration: none; }
+.unidark .content a.header, .univerydark .content a.header { text-decoration: none; }
 
-:is(.unilight, .unidark) .chapter li a.active {
+:is(.unilight, .unidark, .univerylight, .univerydark) .chapter li a.active {
     font-weight: 600;
     box-shadow: inset 3px 0 0 var(--sidebar-active);
     padding-inline-start: 8px;
@@ -899,4 +899,16 @@ html:not(.js) .sidebar-resize-handle {
 .home-logo img {
     width: min(520px, 80%);
     height: auto;
+}
+
+/* Uni Very Light / Very Dark: no shaded areas, so draw thin dividers */
+:is(.univerylight, .univerydark) #mdbook-sidebar {
+    border-inline-end: 1px solid var(--divider);
+}
+:is(.univerylight, .univerydark) #mdbook-menu-bar {
+    border-block-end-color: var(--divider);
+}
+.univerylight pre > code.hljs {
+    border: 1px solid var(--divider);
+    border-radius: 4px;
 }

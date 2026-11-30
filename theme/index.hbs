@@ -155,6 +155,8 @@
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-dark">Dark</button></li>
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unilight">Unilight</button></li>
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unidark">Unidark</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerylight">Uni Very Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerydark">Uni Very Dark</button></li>
                         </ul>
                         {{#if search_enabled}}
                         <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
@@ -382,7 +384,7 @@
                     div.textContent = code.textContent;
                     code.parentNode.replaceWith(div);
                 });
-                var dark = ['navy', 'coal', 'ayu', 'unidark'].some(function (t) {
+                var dark = ['navy', 'coal', 'ayu', 'unidark', 'univerydark'].some(function (t) {
                     return document.documentElement.classList.contains(t);
                 });
                 mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default', flowchart: { useMaxWidth: false } });

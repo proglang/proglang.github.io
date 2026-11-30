@@ -14,9 +14,9 @@
 
         <link rel="icon" href="../../../favicon-97ed4656.svg">
         <link rel="shortcut icon" href="../../../favicon-b4d401ae.png">
-        <link rel="stylesheet" href="../../../css/variables-c488bc35.css">
+        <link rel="stylesheet" href="../../../css/variables-2df027ff.css">
         <link rel="stylesheet" href="../../../css/general-be5dad97.css">
-        <link rel="stylesheet" href="../../../css/chrome-2cc4c944.css">
+        <link rel="stylesheet" href="../../../css/chrome-f24d651d.css">
         <link rel="stylesheet" href="../../../css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
@@ -121,6 +121,8 @@
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-dark">Dark</button></li>
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unilight">Unilight</button></li>
                             <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unidark">Unidark</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerylight">Uni Very Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerydark">Uni Very Dark</button></li>
                         </ul>
                         <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
                             <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
@@ -218,7 +220,7 @@
 
         <script src="../../../clipboard-1626706a.min.js"></script>
         <script src="../../../highlight-1036bc7d.js"></script>
-        <script src="../../../book-5429d676.js"></script>
+        <script src="../../../book-b558e583.js"></script>
 
         <!-- Custom JS scripts -->
 
@@ -236,7 +238,7 @@
                     div.textContent = code.textContent;
                     code.parentNode.replaceWith(div);
                 });
-                var dark = ['navy', 'coal', 'ayu', 'unidark'].some(function (t) {
+                var dark = ['navy', 'coal', 'ayu', 'unidark', 'univerydark'].some(function (t) {
                     return document.documentElement.classList.contains(t);
                 });
                 mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default', flowchart: { useMaxWidth: false } });

@@ -208,7 +208,7 @@
    JetBrains Mono headings and code (see the bottom of chrome.css).
    ------------------------------------------------------------------------ */
 
-.unilight {
+.unilight, .univerylight {
     --menu-bar-height: 64px;
     --menu-bar-img-height: 58px;
     --mono-font: "JetBrains Mono", "Source Code Pro", Consolas, "Ubuntu Mono", Menlo, "DejaVu Sans Mono", monospace, monospace;
@@ -275,7 +275,7 @@
     --sidebar-header-border-color: #344A9A;
 }
 
-.unidark {
+.unidark, .univerydark {
     --menu-bar-height: 64px;
     --menu-bar-img-height: 58px;
     --mono-font: "JetBrains Mono", "Source Code Pro", Consolas, "Ubuntu Mono", Menlo, "DejaVu Sans Mono", monospace, monospace;
@@ -340,4 +340,32 @@
     --blockquote-caution-color: #ff7a85;
 
     --sidebar-header-border-color: #344A9A;
+}
+
+/* Uni Very Light / Uni Very Dark: the Uni themes with every surface pure
+   white / black; areas are separated by thin Blau lines instead of shades. */
+
+.univerylight {
+    --code-bg: #ffffff;
+    --sidebar-bg: #ffffff;
+    --sidebar-spacer: #D7D8EC;
+    --theme-popup-bg: #ffffff;
+    --quote-bg: #ffffff;
+    --table-alternate-bg: #ffffff;
+    --divider: #D7D8EC;
+}
+
+.univerydark {
+    --bg: #000000;
+    --code-bg: #0b0b14;
+    --sidebar-bg: #000000;
+    --sidebar-spacer: #141c66;
+    --theme-popup-bg: #000000;
+    --theme-hover: #10142e;
+    --quote-bg: #0b0b14;
+    --table-border-color: #141c66;
+    --table-alternate-bg: #0b0b14;
+    --searchresults-li-bg: #0b0b14;
+    --overlay-bg: rgba(0, 0, 0, 0.6);
+    --divider: #141c66;
 }
