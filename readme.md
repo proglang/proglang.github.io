@@ -47,7 +47,7 @@ files:
   (<https://cd.uni-freiburg.de/farben/>): Blau, Dunkelblau, the Blau tints,
   Sand, Gelb, Braun, and Grün only for the bar under page titles. Unidark sits on
   Dunkelblau.
-- `index.hbs`: theme picker offers Auto/Light/Dark/Unilight/Unidark/Uni Very Light/Uni Very Dark (the "very" ones are the Uni themes on pure white / black). In the Uni
+- `index.hbs`: theme picker offers Auto/Light/Dark/Uni Light/Uni Dark/Uni Very Light/Uni Very Dark (the "very" ones are the Uni themes on pure white / black and the defaults; theme ids are `unilight`, `unidark`, `univerylight`, `univerydark`). In the Uni
   themes the menu bar shows the progλang logo
   (`src/img/proglang-logo-{light,dark}.svg`) instead of the title text, and
   headings/code use JetBrains Mono (rules at the bottom of `css/chrome.css`).
