@@ -199,3 +199,145 @@
         --sidebar-header-border-color: #3473ad;
     }
 }
+
+/* ------------------------------------------------------------------------
+   Unilight / Unidark: University of Freiburg CD palette
+   (https://cd.uni-freiburg.de/farben/). Blau #344A9A, Dunkelblau #00004a,
+   Blau 80/60/40/20 %, Sand, Grün #00a082 (only for the bar under page
+   titles), Gelb, Braun. These themes also switch on the progλang logo,
+   JetBrains Mono headings and code (see the bottom of chrome.css).
+   ------------------------------------------------------------------------ */
+
+.unilight {
+    --menu-bar-height: 64px;
+    --menu-bar-img-height: 58px;
+    --mono-font: "JetBrains Mono", "Source Code Pro", Consolas, "Ubuntu Mono", Menlo, "DejaVu Sans Mono", monospace, monospace;
+
+    --uni-gruen: #00a082;
+    --heading-fg: #00004a;               /* Dunkelblau */
+    --code-bg: #faf8f1;                  /* Sand 50 % */
+
+    --bg: #ffffff;
+    --fg: #000000;
+
+    --sidebar-bg: #faf8f1;               /* Sand 50 % */
+    --sidebar-fg: #00004a;               /* Dunkelblau */
+    --sidebar-non-existant: #868DC2;     /* Blau 60 % */
+    --sidebar-active: #344A9A;           /* Blau */
+    --sidebar-spacer: #f6f1e3;           /* Sand 100 % */
+
+    --scrollbar: #AFB1D8;                /* Blau 40 % */
+
+    --icons: #5D6BAD;                    /* Blau 80 % */
+    --icons-hover: #00004a;
+
+    --links: #344A9A;
+
+    --inline-code-color: #00004a;
+
+    --theme-popup-bg: #faf8f1;
+    --theme-popup-border: #AFB1D8;
+    --theme-hover: #D7D8EC;              /* Blau 20 % */
+
+    --quote-bg: #faf8f1;
+    --quote-border: #AFB1D8;
+
+    --warning-border: #ffe863;           /* Gelb */
+
+    --table-border-color: #D7D8EC;
+    --table-header-bg: #D7D8EC;
+    --table-alternate-bg: #faf8f1;
+
+    --searchbar-border-color: #AFB1D8;
+    --searchbar-bg: #ffffff;
+    --searchbar-fg: #000000;
+    --searchbar-shadow-color: #AFB1D8;
+    --searchresults-header-fg: #5D6BAD;
+    --searchresults-border-color: #AFB1D8;
+    --searchresults-li-bg: #D7D8EC;
+    --search-mark-bg: #fff1a1;           /* Gelb 60 % */
+
+    --color-scheme: light;
+
+    --copy-button-filter: invert(42%) sepia(17%) saturate(1278%) hue-rotate(194deg) brightness(92%) contrast(88%);
+    --copy-button-filter-hover: invert(25%) sepia(36%) saturate(1530%) hue-rotate(206deg) brightness(93%) contrast(90%);
+
+    --footnote-highlight: #344A9A;
+
+    --overlay-bg: rgba(0, 0, 74, 0.25);
+
+    --blockquote-note-color: #344A9A;    /* Blau */
+    --blockquote-tip-color: #5D6BAD;     /* Blau 80 % */
+    --blockquote-important-color: #00004a; /* Dunkelblau */
+    --blockquote-warning-color: #8f6b30; /* Braun */
+    --blockquote-caution-color: #b52731;
+
+    --sidebar-header-border-color: #344A9A;
+}
+
+.unidark {
+    --menu-bar-height: 64px;
+    --menu-bar-img-height: 58px;
+    --mono-font: "JetBrains Mono", "Source Code Pro", Consolas, "Ubuntu Mono", Menlo, "DejaVu Sans Mono", monospace, monospace;
+
+    --uni-gruen: #00a082;
+    --heading-fg: #ffffff;
+    --code-bg: #080c56;                  /* Dunkelblau + 15 % Blau */
+
+    --bg: #00004a;                       /* Dunkelblau */
+    --fg: #D7D8EC;                       /* Blau 20 % */
+
+    --sidebar-bg: #080c56;
+    --sidebar-fg: #AFB1D8;               /* Blau 40 % */
+    --sidebar-non-existant: #5D6BAD;     /* Blau 80 % */
+    --sidebar-active: #ffffff;
+    --sidebar-spacer: #141c66;
+
+    --scrollbar: #5D6BAD;
+
+    --icons: #868DC2;                    /* Blau 60 % */
+    --icons-hover: #ffffff;
+
+    --links: #ffffff;
+
+    --inline-code-color: #f6f1e3;        /* Sand */
+
+    --theme-popup-bg: #080c56;
+    --theme-popup-border: #344A9A;
+    --theme-hover: #1a2370;
+
+    --quote-bg: #080c56;
+    --quote-border: #344A9A;
+
+    --warning-border: #ffe863;           /* Gelb */
+
+    --table-border-color: #1a2370;
+    --table-header-bg: #344A9A;
+    --table-alternate-bg: #05084f;
+
+    --searchbar-border-color: #344A9A;
+    --searchbar-bg: #D7D8EC;
+    --searchbar-fg: #00004a;
+    --searchbar-shadow-color: #00002a;
+    --searchresults-header-fg: #868DC2;
+    --searchresults-border-color: #344A9A;
+    --searchresults-li-bg: #080c56;
+    --search-mark-bg: #344A9A;
+
+    --color-scheme: dark;
+
+    --copy-button-filter: invert(60%) sepia(10%) saturate(1200%) hue-rotate(195deg) brightness(95%) contrast(88%);
+    --copy-button-filter-hover: invert(100%);
+
+    --footnote-highlight: #AFB1D8;
+
+    --overlay-bg: rgba(0, 0, 30, 0.6);
+
+    --blockquote-note-color: #868DC2;    /* Blau 60 % */
+    --blockquote-tip-color: #AFB1D8;     /* Blau 40 % */
+    --blockquote-important-color: #f5c2ed; /* Rosa */
+    --blockquote-warning-color: #ffe863; /* Gelb */
+    --blockquote-caution-color: #ff7a85;
+
+    --sidebar-header-border-color: #344A9A;
+}

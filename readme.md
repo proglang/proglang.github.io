@@ -42,7 +42,17 @@ files:
 - `book.js`: `chapterNavigation()` removed (there is no prev/next nav), with the
   Escape-closes-a-zoomed-image bit from it added back at the end of the file; the
   dark theme uses the tomorrow-night highlight stylesheet.
-- `css/variables.css`: our colour palette, only `light` and `dark` themes.
+- `css/variables.css`: our colour palette: `light` and `dark`, plus `unilight`
+  and `unidark`, whose colours all come from the University of Freiburg CD
+  (<https://cd.uni-freiburg.de/farben/>): Blau, Dunkelblau, the Blau tints,
+  Sand, Gelb, Braun, and Grün only for the bar under page titles. Unidark sits on
+  Dunkelblau.
+- `index.hbs`: theme picker offers Auto/Light/Dark/Unilight/Unidark. In the Uni
+  themes the menu bar shows the progλang logo
+  (`src/img/proglang-logo-{light,dark}.svg`) instead of the title text, and
+  headings/code use JetBrains Mono (rules at the bottom of `css/chrome.css`).
+  `book.js` and the mermaid setup treat `unidark` as a dark theme.
+- `src/home.md` ends with the large logo (light/dark swapped by `chrome.css`).
 - `css/chrome.css`: menu title alignment, `menu-icon`, unlisted-pages rule.
 - `css/general.css`: table alignment/overflow.
 - `fonts/fonts.css`, `highlight.js`: local fonts, extra languages.

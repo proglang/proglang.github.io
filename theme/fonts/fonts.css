@@ -98,3 +98,29 @@
   font-weight: 500;
   src: url('source-code-pro-v11-all-charsets-500.woff2') format('woff2');
 }
+
+/* JetBrains Mono (no-ligature build), used for code and headings to match the logo.
+   See JETBRAINS-MONO-LICENSE.txt. */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('JetBrains Mono NL'), url('JetBrainsMonoNL-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local('JetBrains Mono NL Medium'), url('JetBrainsMonoNL-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('JetBrains Mono NL Bold'), url('JetBrainsMonoNL-Bold.ttf') format('truetype');
+}
