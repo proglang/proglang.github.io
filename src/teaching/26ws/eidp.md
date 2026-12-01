@@ -56,7 +56,7 @@
 [lecture10-rec]: https://www.youtube.com/watch?v=WoaJnXjpFMU
 [lecture11-rec]: https://www.youtube.com/watch?v=r7-aF12Ha80
 [lecture12-rec]: https://youtube.com/live/hVGmkkQVG6Y
-[lecture13-rec]: https://youtube.com/live/hVGmkkQVG6Y
+[lecture13-rec]: https://youtube.com/live/FVzzfQ-ZpoE
 
 ## Übungen
 
