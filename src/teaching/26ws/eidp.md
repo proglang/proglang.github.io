@@ -22,7 +22,7 @@
 | Mi 18.11.26 | Iteration: while | | [yt][lecture09-rec] |
 | Di 24.11.26 | Datenklassen | [infoI08][lecture08-info08], [infoI08-handout][lecture08-info08-handout]  | [yt][lecture10-rec] |
 | Mi 25.11.26 | Alternativen, Patternmatching | [infoI09][lecture09-info09], [infoI09-handout][lecture09-info09-handout] | [yt][lecture11-rec] |
-| Di 01.12.26 | Bäume | [infoI10][lecture10-info10], [infoI10-handout][lecture10-info10-handout] | [yt][lecture12-rec]
+| Di 01.12.26 | Bäume | [infoI10][lecture10-info10], [infoI10-handout][lecture10-info10-handout] | [yt][lecture12-rec] (Aufnahmefehler, nur Ton)
 | Mi 02.12.26 | Bäume, Suchbäume | | [yt][lecture13-rec]
 
 [lecture00-script1]: eidp/setup/setup.html
