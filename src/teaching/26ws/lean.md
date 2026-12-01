@@ -22,6 +22,7 @@
 | Tu 2026-11-10 | Type classes, Propositions | [Slides 04][lecture04-1-slides], [Week04.lean][lecture04-1-lean] | [rec][lecture04-recording] |
 | Tu 2026-11-17 | **No lecture.** Join us at the talk by Joachim Breitner (Lean FRO), [Lean – Architecture, Meaning and Trust][breitner-talk], **14:30–16:00, SR 404, Mathematical Institute** | - | - |
 | Tu 2026-11-24 | IO, Monads | [Slides_05][lecture05-1-slides], [Slides_06][lecture06-1-slides], [Week05.lean][lecture05-1-lean], [Week06.lean][lecture06-1-lean] | [rec][lecture05-recording] |
+| Tu 2026-12-01 | Monads, Test Data Generators | [Slides_06][lecture06-1-slides] (from slide 18), [Slides_07][lecture07-1-slides], [Week06.lean][lecture06-1-lean], [Week07.lean][lecture07-1-lean] | [rec][lecture06-recording] |
 
 [breitner-talk]: https://www.math.uni-freiburg.de/wochenprogramm/de/vortragsreihe/alle/20261116/20261123
 [fpil-ch1]: https://lean-lang.org/functional_programming_in_lean/Getting-to-Know-Lean/
@@ -45,6 +46,9 @@
 [lecture05-recording]: https://archive.informatik.uni-freiburg.de/courses/proglang/2026-WS-Lean/2026-11-24-lecture-1.mp4
 [lecture06-1-slides]: /teaching/26ws/lean/slides/lecture06-1.pdf
 [lecture06-1-lean]: /teaching/26ws/lean/code/Week06.lean
+[lecture06-recording]: https://video.proglang.de/recordings/2026ws/lean-lecture/2026-12-01.mp4
+[lecture07-1-slides]: /teaching/26ws/lean/slides/lecture07-1.pdf
+[lecture07-1-lean]: /teaching/26ws/lean/code/Week07.lean
 
 ## Tutorial
 
