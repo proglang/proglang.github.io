@@ -22,6 +22,8 @@
 | Mi 18.11.26 | Iteration: while | | [yt][lecture09-rec] |
 | Di 24.11.26 | Datenklassen | [infoI08][lecture08-info08], [infoI08-handout][lecture08-info08-handout]  | [yt][lecture10-rec] |
 | Mi 25.11.26 | Alternativen, Patternmatching | [infoI09][lecture09-info09], [infoI09-handout][lecture09-info09-handout] | [yt][lecture11-rec] |
+| Di 01.12.26 | Bäume | [infoI10][lecture10-info10], [infoI10-handout][lecture10-info10-handout] | [yt][lecture12-rec]
+| Mi 02.12.26 | Bäume, Suchbäume | | [yt][lecture13-rec]
 
 [lecture00-script1]: eidp/setup/setup.html
 [lecture00-script2]: eidp/abgabesystem/abgabesystem.html
@@ -47,10 +49,14 @@
 [lecture08-info08-handout]: eidp/slides/infoI08-handout.pdf
 [lecture09-info09]: eidp/slides/infoI09.pdf
 [lecture09-info09-handout]: eidp/slides/infoI09-handout.pdf
+[lecture10-info10]: eidp/slides/infoI10.pdf
+[lecture10-info10-handout]: eidp/slides/infoI10-handout.pdf
 [lecture08-rec]: https://www.youtube.com/watch?v=BRGy5AwCjKk
 [lecture09-rec]: https://www.youtube.com/watch?v=58KdOp6WIsA
 [lecture10-rec]: https://www.youtube.com/watch?v=WoaJnXjpFMU
 [lecture11-rec]: https://www.youtube.com/watch?v=r7-aF12Ha80
+[lecture12-rec]: https://youtube.com/live/hVGmkkQVG6Y
+[lecture13-rec]: https://youtube.com/live/hVGmkkQVG6Y
 
 ## Übungen
 
