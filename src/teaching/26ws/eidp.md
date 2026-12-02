@@ -68,7 +68,6 @@
 | Mi 11.11.26 | Di 17.11.26 10:00 über [Git][git] | [Blatt04][exercise04-pdf]
 | Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf]
 | Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf]
-| Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf]
 
 Bitte beachten Sie die [Abgaberegeln][rules]. Lösungen zu den Übungsblättern finden Sie [hier][solutions].
 
