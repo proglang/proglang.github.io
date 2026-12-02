@@ -54,7 +54,7 @@
 [lecture08-rec]: https://www.youtube.com/watch?v=BRGy5AwCjKk
 [lecture09-rec]: https://www.youtube.com/watch?v=58KdOp6WIsA
 [lecture10-rec]: https://www.youtube.com/watch?v=WoaJnXjpFMU
-[lecture11-rec]: https://www.youtube.com/watch?v=r7-aF12Ha80
+[lecture11-rec]: https://youtu.be/KMuNFDxRZJ0
 [lecture12-rec]: https://youtube.com/live/hVGmkkQVG6Y
 [lecture13-rec]: https://youtube.com/live/FVzzfQ-ZpoE
 
