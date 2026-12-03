@@ -24,7 +24,14 @@
 | Mi 25.11.26 | Alternativen, Patternmatching | [infoI09][lecture09-info09], [infoI09-handout][lecture09-info09-handout] | [yt][lecture11-rec] |
 | Di 01.12.26 | Bäume | [infoI10][lecture10-info10], [infoI10-handout][lecture10-info10-handout] | [yt][lecture12-rec] (ohne Bild)
 | Mi 02.12.26 | Bäume, Suchbäume | | [yt][lecture13-rec]
+| Di 08.12.26 | Veränderliche Daten | [infoI11][slides-info11], [infoI11-handout][handout-info11] | [yt][lecture14-rec]
+| Mi 09.12.26 | Objekt-Orientierung | [infoI12][slides-info12], [infoI12-handout][handout-info12] | [yt][lecture15-rec]
 
+
+[slides-info11]: eidp/slides/infoI11.pdf
+[slides-info12]: eidp/slides/infoI12.pdf
+[handout-info11]: eidp/slides/infoI11-handout.pdf
+[handout-info12]: eidp/slides/infoI12-handout.pdf
 [lecture00-script1]: eidp/setup/setup.html
 [lecture00-script2]: eidp/abgabesystem/abgabesystem.html
 [lecture00-info00]: eidp/slides/infoI00.pdf
@@ -57,6 +64,8 @@
 [lecture11-rec]: https://www.youtube.com/watch?v=r7-aF12Ha80
 [lecture12-rec]: https://youtube.com/live/hVGmkkQVG6Y
 [lecture13-rec]: https://youtu.be/KMuNFDxRZJ0
+[lecture14-rec]: https://www.youtube.com/watch?v=qRfFO3qp-E0
+[lecture15-rec]: https://www.youtube.com/watch?v=JA7Q-r_9txU
 
 ## Übungen
 
