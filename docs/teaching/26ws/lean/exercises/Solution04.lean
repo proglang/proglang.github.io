@@ -144,24 +144,29 @@ structure ND (α : Type) where
   run : List α
 
 instance : Monad ND where
-  pure x := sorry
-  bind x f := sorry
+  pure x := ⟨ [x] ⟩
+  bind x f := ⟨ x.run.flatMap fun a => (f a).run ⟩
 
-def choose (xs : List α) : ND α := sorry
+def choose (xs : List α) : ND α := ⟨ xs ⟩
 
-def abort : ND α := sorry
+def abort : ND α := ⟨ [] ⟩
 
 abbrev Graph (n : Type) := List (n × List n)
 abbrev Coloring (n c : Type) := List (n × c)
 
-def solveFrom [BEq n] [BEq c] (colors : List c) :
-    Graph n → Coloring n c → ND (Coloring n c)
-  | [], coloring => sorry
-  | (node, neighbors) :: g, coloring => do
-    sorry
-
 def solve [BEq n] [BEq c] (g : Graph n) (colors : List c) : ND (Coloring n c) :=
-  solveFrom colors g []
+  go colors g []
+  where
+    go [BEq n] [BEq c] (colors : List c) : Graph n → Coloring n c → _
+    | [], coloring => pure coloring
+    | (x, ns) :: xs, coloring => do
+      let c ← choose colors
+      if ns.any fun n => coloring.lookup n == some c then
+        abort
+      else
+        go colors xs ((x, c) :: coloring)
+
+
 
 --   1
 --  / \
@@ -170,6 +175,8 @@ def solve [BEq n] [BEq c] (g : Graph n) (colors : List c) : ND (Coloring n c) :=
 --   2
 def exampleGraph : Graph Nat :=
   [(0, [1, 2]), (1, [3, 0]), (2, [3, 0]), (3, [1, 2])]
+
+#eval solve exampleGraph ["red", "blue"]
 
 -- Exercise 4: State -----------------------------------------------------------
 
@@ -282,9 +289,15 @@ partial def eval' : Expr → State Env Val
     modify (update x v)
     return .unit
   | .loop cond body => do
-    sorry
+    let v ← eval' cond
+    match v with
+    | .bool false => pure .unit
+    | .bool true => eval' (.seq body (.loop cond body))
+    | .error e => pure (.error e)
+    | _ => pure (.error "loop condition is not a bool")
   | .seq e1 e2 => do
-    sorry
+    let _ ← eval' e1
+    eval' e2
 
 -- Bonus: Reader and Output
 
@@ -293,10 +306,10 @@ structure Reader (ρ : Type) (α : Type) where
   run : ρ → α
 
 instance : Monad (Reader ρ) where
-  pure x := ⟨fun _ => x⟩
-  bind x f := ⟨fun r => (f (x.run r)).run r⟩
+  pure x := ⟨ fun _ => x ⟩
+  bind x f := ⟨ fun ρ =>  (f (x.run ρ)).run ρ ⟩
 
-def ask' : Reader ρ ρ := sorry
+def ask' : Reader ρ ρ := ⟨ fun ρ => ρ ⟩
 
 class Monoid (α : Type) where
   op : α → α → α
@@ -312,12 +325,13 @@ structure Output (β : Type) (α : Type) where
   val : α
 
 instance [Monoid β] : Monad (Output β) where
-  pure x := ⟨Monoid.id, x⟩
+  pure x := ⟨ Monoid.id , x ⟩
   bind x f :=
     let r := f x.val
-    ⟨Monoid.op x.log r.log, r.val⟩
+    ⟨ Monoid.op x.log r.log , r.val ⟩
 
-def tell (b : β) : Output β Unit := sorry
+def tell (b : β) : Output β Unit :=
+  ⟨ b, () ⟩
 
 -- Examples from the exercise sheet --------------------------------------------
 -- `#eval e` shows the value of `e`. `#guard b` evaluates the `Bool` expression
