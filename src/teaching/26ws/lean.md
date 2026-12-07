@@ -7,11 +7,6 @@
 - Tutorial: Monday 10AM, Building 101 Room 00-017/19, [room](https://video.proglang.de/oidc/room/2026ws-lean)
 - Chat: [zulip channel](https://chat.proglang.de/join/dzmad3m76sci2jy3yoetsfwb/)
 
-> [!WARNING]
-> **Lecture Online Room**
->
-> Today lecture is streamed here: [room](https://video.proglang.de/oidc/room/2026ws-lean)!
-
 ## Lecture
 
 | Date | Topic | Material | Recording
