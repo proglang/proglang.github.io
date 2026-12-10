@@ -78,6 +78,7 @@
 | Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf]
 | Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf]
 | Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf]
+| Mi 09.12.26 | Di 15.12.26 10:00 über [Git][git] | [Blatt08][exercise08-pdf]
 
 Bitte beachten Sie die [Abgaberegeln][rules]. Lösungen zu den Übungsblättern finden Sie [hier][solutions].
 
@@ -97,6 +98,7 @@ Notizen aus den Tutorien finden Sie [hier][tutor-notes].
 [exercise05-pdf]: eidp/sheets/sheet05.pdf
 [exercise06-pdf]: eidp/sheets/sheet06.pdf
 [exercise07-pdf]: eidp/sheets/sheet07.pdf
+[exercise08-pdf]: eidp/sheets/sheet08.pdf
 
 ## Leistungen
 
