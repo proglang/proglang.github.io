@@ -26,12 +26,19 @@
 | Mi 02.12.26 | Bäume, Suchbäume | | [yt][lecture13-rec]
 | Di 08.12.26 | Veränderliche Daten | [infoI11][slides-info11], [infoI11-handout][handout-info11] | [yt][lecture14-rec]
 | Mi 09.12.26 | Objekt-Orientierung | [infoI12][slides-info12], [infoI12-handout][handout-info12] | [yt][lecture15-rec]
+| Di 15.12.26 | Aggregierung, Properties, Operatoren | [infoI13][slides-info13], [infoI13-handout][handout-info13] | [yt][lecture16-rec]
+| Mi 16.12.26 | Objekt-Orientierung | [infoI14][slides-info14], [infoI14-handout][handout-info14] | [yt][lecture17-rec]
+
 
 
 [slides-info11]: eidp/slides/infoI11.pdf
 [slides-info12]: eidp/slides/infoI12.pdf
 [handout-info11]: eidp/slides/infoI11-handout.pdf
 [handout-info12]: eidp/slides/infoI12-handout.pdf
+[slides-info13]: eidp/slides/infoI13.pdf
+[slides-info14]: eidp/slides/infoI14.pdf
+[handout-info13]: eidp/slides/infoI13-handout.pdf
+[handout-info14]: eidp/slides/infoI14-handout.pdf
 [lecture00-script1]: eidp/setup/setup.html
 [lecture00-script2]: eidp/abgabesystem/abgabesystem.html
 [lecture00-info00]: eidp/slides/infoI00.pdf
@@ -66,6 +73,8 @@
 [lecture13-rec]: https://youtu.be/KMuNFDxRZJ0
 [lecture14-rec]: https://www.youtube.com/watch?v=qRfFO3qp-E0
 [lecture15-rec]: https://www.youtube.com/watch?v=JA7Q-r_9txU
+[lecture16-rec]: https://www.youtube.com/watch?v=wJguROYPbQg
+[lecture17-rec]: https://www.youtube.com/watch?v=JJ9IWixKZ60
 
 ## Übungen
 
