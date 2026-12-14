@@ -19,6 +19,7 @@
 | Tu 2026-11-24 | IO, Monads | [Slides_05][lecture05-1-slides], [Slides_06][lecture06-1-slides], [Week05.lean][lecture05-1-lean], [Week06.lean][lecture06-1-lean] | [rec][lecture05-recording] |
 | Tu 2026-12-01 | Monads, Test Data Generators | [Slides_07][lecture07-1-slides], [Week07.lean][lecture07-1-lean] | [rec][lecture06-recording] |
 | Tu 2026-12-08 | Structures, Combinators Parsers | [Slides_08_1][lecture08-1-slides], [Slides_08_2][lecture08-2-slides], [Week08_1.lean][lecture08-1-lean], [Week08_2.lean][lecture08-2-lean] | [rec][lecture08-recording] |
+| Tu 2026-12-15 | Functors, Applicatives, etc | [Slides_09_1][lecture09-1-slides], [Week09_1.lean][lecture09-1-lean] | [rec][lecture09-recording] |
 
 [breitner-talk]: https://www.math.uni-freiburg.de/wochenprogramm/de/vortragsreihe/alle/20261116/20261123
 [fpil-ch1]: https://lean-lang.org/functional_programming_in_lean/Getting-to-Know-Lean/
@@ -50,6 +51,11 @@
 [lecture08-2-slides]: /teaching/26ws/lean/slides/lecture08-2.pdf
 [lecture08-1-lean]: /teaching/26ws/lean/code/Week08_1.lean
 [lecture08-2-lean]: /teaching/26ws/lean/code/Week08_2.lean
+[lecture09-recording]: https://archive.informatik.uni-freiburg.de/courses/proglang/2026-WS-Lean/2026-12-15-lecture-1.mp4
+[lecture09-1-slides]: /teaching/26ws/lean/slides/lecture09-1.pdf
+[lecture09-2-slides]: /teaching/26ws/lean/slides/lecture09-2.pdf
+[lecture09-1-lean]: /teaching/26ws/lean/code/Week09_1.lean
+[lecture09-2-lean]: /teaching/26ws/lean/code/Week09_2.lean
 
 ## Tutorial
 
