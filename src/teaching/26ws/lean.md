@@ -69,7 +69,7 @@
 | Mo 2026-11-30 | IO, Monads | [Sheet 04][sheet04-pdf], [Template04.lean][sheet04-template], [Solution04.lean][sheet04-solution] | [rec][tutorial05-recording] |
 | Mo 2026-12-07 | Test Data Generators | [Sheet 05][sheet05-pdf], [Template05.lean][sheet05-template], [Solution05.lean][sheet05-solution] | [rec][tutorial06-recording] |
 | Mo 2026-12-14 | Parsers | [Sheet 06][sheet06-pdf], [Template06.lean][sheet06-template] | - |
-<!-- | Mo 2026-12-21 | | | [rec][tutorial08-recording] | -->
+| Mo 2026-12-21 | Applicatives | [Sheet 07][sheet07-pdf], [Template07.lean][sheet07-template] | - |
 <!-- Mo 2026-12-28, Mo 2027-01-04: Christmas break (2026-12-24 to 2027-01-06) -->
 <!-- | Mo 2027-01-11 | | | [rec][tutorial09-recording] | -->
 <!-- | Mo 2027-01-18 | | | [rec][tutorial10-recording] | -->
@@ -97,6 +97,8 @@
 [sheet05-solution]: /teaching/26ws/lean/exercises/Solution05.lean
 [sheet06-pdf]: /teaching/26ws/lean/exercises/sheet06.pdf
 [sheet06-template]: /teaching/26ws/lean/exercises/Template06.lean
+[sheet07-pdf]: /teaching/26ws/lean/exercises/sheet07.pdf
+[sheet07-template]: /teaching/26ws/lean/exercises/Template07.lean
 [tutorial05-recording]: https://video.proglang.de/recordings/2026ws/lean/2026-11-30.mp4
 [tutorial06-recording]: https://video.proglang.de/recordings/2026ws/lean/2026-12-07.mp4
 [tutorial07-recording]: https://video.proglang.de/recordings/2026ws/lean/2026-12-14.mp4
