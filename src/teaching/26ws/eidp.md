@@ -94,6 +94,9 @@ Bei Fragen zu den Übungen, melden Sie sich gerne im [Forum][forum].
 
 Notizen aus den Tutorien finden Sie [hier][tutor-notes].
 
+> [!NOTE]
+> Die Quizze aus den Tutoraten finden Sie ab sofort in der Spalte „Quiz“. Die Bearbeitung ist freiwillig und bietet Ihnen die Möglichkeit, Ihr Verständnis der behandelten Inhalte zu überprüfen.
+
 [rules]: /teaching/26ws/eidp/rules.html
 [solutions]: https://git.proglang.de/2026WS-EidP/solutions
 [forum]: https://git.proglang.de/2026WS-EidP/forum/issues
