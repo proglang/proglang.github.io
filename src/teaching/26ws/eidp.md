@@ -18,9 +18,9 @@
 | Mi 04.11.26 | Bedingte Ausfuehrung | [infoI05][lecture04-info05], [infoI05-handout][lecture04-info05-handout] | [yt][lecture05-rec] |
 | Di 10.11.26 | Sequenzen, Iteration | [infoI06][lecture06-info06], [infoI06-handout][lecture06-info06-handout] | [yt][lecture06-rec] |
 | Mi 11.11.26 | Iteration | [infoI07][lecture07-info07], [infoI07-handout][lecture07-info07-handout] | [yt][lecture07-rec] |
-| Di 17.11.26 | Iteration |  | [yt][lecture08-rec] |
+| Di 17.11.26 | Iteration | | [yt][lecture08-rec] |
 | Mi 18.11.26 | Iteration: while | | [yt][lecture09-rec] |
-| Di 24.11.26 | Datenklassen | [infoI08][lecture08-info08], [infoI08-handout][lecture08-info08-handout]  | [yt][lecture10-rec] |
+| Di 24.11.26 | Datenklassen | [infoI08][lecture08-info08], [infoI08-handout][lecture08-info08-handout] | [yt][lecture10-rec] |
 | Mi 25.11.26 | Alternativen, Patternmatching | [infoI09][lecture09-info09], [infoI09-handout][lecture09-info09-handout] | [yt][lecture11-rec] |
 | Di 01.12.26 | Bäume | [infoI10][lecture10-info10], [infoI10-handout][lecture10-info10-handout] | [yt][lecture12-rec] (ohne Bild)
 | Mi 02.12.26 | Bäume, Suchbäume | | [yt][lecture13-rec]
@@ -28,8 +28,6 @@
 | Mi 09.12.26 | Objekt-Orientierung | [infoI12][slides-info12], [infoI12-handout][handout-info12] | [yt][lecture15-rec]
 | Di 15.12.26 | Aggregierung, Properties, Operatoren | [infoI13][slides-info13], [infoI13-handout][handout-info13] | [yt][lecture16-rec]
 | Mi 16.12.26 | Objekt-Orientierung | [infoI14][slides-info14], [infoI14-handout][handout-info14] | [yt][lecture17-rec]
-
-
 
 [slides-info11]: eidp/slides/infoI11.pdf
 [slides-info12]: eidp/slides/infoI12.pdf
@@ -78,17 +76,17 @@
 
 ## Übungen
 
-| Datum | Abgabe | Material |
-| :----- | :----- | :----- |
-| Mi 21.10.26 | Di 27.10.26 10:00 über [Git][git] | [Blatt01][exercise01-pdf]
-| Mi 28.10.26 | Di 03.11.26 10:00 über [Git][git] | [Blatt02][exercise02-pdf]
-| Mi 04.11.26 | Di 10.11.26 10:00 über [Git][git] | [Blatt03][exercise03-pdf]
-| Mi 11.11.26 | Di 17.11.26 10:00 über [Git][git] | [Blatt04][exercise04-pdf]
-| Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf]
-| Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf]
-| Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf]
-| Mi 09.12.26 | Di 15.12.26 10:00 über [Git][git] | [Blatt08][exercise08-pdf]
-| Mi 16.12.26 | Di 22.12.26 10:00 über [Git][git] | [Blatt09][exercise09-pdf]
+| Datum | Abgabe | Übungsblatt | Quiz |
+| :----- | :----- | :----- | :----- |
+| Mi 21.10.26 | Di 27.10.26 10:00 über [Git][git] | [Blatt01][exercise01-pdf] | [Quiz 01][quiz01] |
+| Mi 28.10.26 | Di 03.11.26 10:00 über [Git][git] | [Blatt02][exercise02-pdf] | [Quiz 02][quiz02] |
+| Mi 04.11.26 | Di 10.11.26 10:00 über [Git][git] | [Blatt03][exercise03-pdf] | [Quiz 03][quiz03] |
+| Mi 11.11.26 | Di 17.11.26 10:00 über [Git][git] | [Blatt04][exercise04-pdf] | [Quiz 04][quiz04] |
+| Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf] | [Quiz 05][quiz05] |
+| Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf] | [Quiz 06][quiz06] |
+| Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf] | [Quiz 07][quiz07] |
+| Mi 09.12.26 | Di 15.12.26 10:00 über [Git][git] | [Blatt08][exercise08-pdf] | [Quiz 08][quiz08] |
+| Mi 16.12.26 | Di 22.12.26 10:00 über [Git][git] | [Blatt09][exercise09-pdf] | |
 
 Bitte beachten Sie die [Abgaberegeln][rules]. Lösungen zu den Übungsblättern finden Sie [hier][solutions].
 
@@ -101,6 +99,7 @@ Notizen aus den Tutorien finden Sie [hier][tutor-notes].
 [forum]: https://git.proglang.de/2026WS-EidP/forum/issues
 [tutor-notes]: https://git.proglang.de/2026WS-EidP/notes
 [git]: https://git.proglang.de/2026WS-EidP
+
 [exercise01-pdf]: eidp/sheets/sheet01.pdf
 [exercise02-pdf]: eidp/sheets/sheet02.pdf
 [exercise03-pdf]: eidp/sheets/sheet03.pdf
@@ -110,6 +109,15 @@ Notizen aus den Tutorien finden Sie [hier][tutor-notes].
 [exercise07-pdf]: eidp/sheets/sheet07.pdf
 [exercise08-pdf]: eidp/sheets/sheet08.pdf
 [exercise09-pdf]: eidp/sheets/sheet09.pdf
+
+[quiz01]: eidp/quizzes/quiz01.md
+[quiz02]: eidp/quizzes/quiz02.md
+[quiz03]: eidp/quizzes/quiz03.md
+[quiz04]: eidp/quizzes/quiz04.md
+[quiz05]: eidp/quizzes/quiz05.md
+[quiz06]: eidp/quizzes/quiz06.md
+[quiz07]: eidp/quizzes/quiz07.md
+[quiz08]: eidp/quizzes/quiz08.md
 
 ## Leistungen
 
