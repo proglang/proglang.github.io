@@ -78,14 +78,14 @@
 
 | Datum | Abgabe | Übungsblatt | Quiz |
 | :----- | :----- | :----- | :----- |
-| Mi 21.10.26 | Di 27.10.26 10:00 über [Git][git] | [Blatt01][exercise01-pdf] | [Quiz 01][quiz01] |
-| Mi 28.10.26 | Di 03.11.26 10:00 über [Git][git] | [Blatt02][exercise02-pdf] | [Quiz 02][quiz02] |
-| Mi 04.11.26 | Di 10.11.26 10:00 über [Git][git] | [Blatt03][exercise03-pdf] | [Quiz 03][quiz03] |
-| Mi 11.11.26 | Di 17.11.26 10:00 über [Git][git] | [Blatt04][exercise04-pdf] | [Quiz 04][quiz04] |
-| Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf] | [Quiz 05][quiz05] |
-| Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf] | [Quiz 06][quiz06] |
-| Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf] | [Quiz 07][quiz07] |
-| Mi 09.12.26 | Di 15.12.26 10:00 über [Git][git] | [Blatt08][exercise08-pdf] | [Quiz 08][quiz08] |
+| Mi 21.10.26 | Di 27.10.26 10:00 über [Git][git] | [Blatt01][exercise01-pdf] | [Quiz01][quiz01] |
+| Mi 28.10.26 | Di 03.11.26 10:00 über [Git][git] | [Blatt02][exercise02-pdf] | [Quiz02][quiz02] |
+| Mi 04.11.26 | Di 10.11.26 10:00 über [Git][git] | [Blatt03][exercise03-pdf] | [Quiz03][quiz03] |
+| Mi 11.11.26 | Di 17.11.26 10:00 über [Git][git] | [Blatt04][exercise04-pdf] | [Quiz04][quiz04] |
+| Mi 18.11.26 | Di 24.11.26 10:00 über [Git][git] | [Blatt05][exercise05-pdf] | [Quiz05][quiz05] |
+| Mi 25.11.26 | Di 01.12.26 10:00 über [Git][git] | [Blatt06][exercise06-pdf] | [Quiz06][quiz06] |
+| Mi 02.12.26 | Di 08.12.26 10:00 über [Git][git] | [Blatt07][exercise07-pdf] | [Quiz07][quiz07] |
+| Mi 09.12.26 | Di 15.12.26 10:00 über [Git][git] | [Blatt08][exercise08-pdf] | [Quiz08][quiz08] |
 | Mi 16.12.26 | Di 22.12.26 10:00 über [Git][git] | [Blatt09][exercise09-pdf] | |
 
 Bitte beachten Sie die [Abgaberegeln][rules]. Lösungen zu den Übungsblättern finden Sie [hier][solutions].
