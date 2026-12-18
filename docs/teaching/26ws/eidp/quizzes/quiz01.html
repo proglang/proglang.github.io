@@ -1,0 +1,585 @@
+<!DOCTYPE HTML>
+<html lang="en" class="univerylight sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>EidP - Woche 1 - Programming Languages Group  – University of Freiburg</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="Programming Languages Group – University of Freiburg">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../../../favicon-97ed4656.svg">
+        <link rel="shortcut icon" href="../../../../favicon-b4d401ae.png">
+        <link rel="stylesheet" href="../../../../css/variables-2df027ff.css">
+        <link rel="stylesheet" href="../../../../css/general-be5dad97.css">
+        <link rel="stylesheet" href="../../../../css/chrome-f24d651d.css">
+        <link rel="stylesheet" href="../../../../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../../../fonts/fonts-6203002d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../../../../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../../../../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../../../../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../../../";
+            const default_light_theme = "univerylight";
+            const default_dark_theme = "univerydark";
+            window.path_to_searchindex_js = "../../../../searchindex-62b3b559.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../../../toc-061312f2.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('univerylight')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../../../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-dark">Dark</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unilight">Uni Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-unidark">Uni Dark</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerylight">Uni Very Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-univerydark">Uni Very Dark</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">
+                        <span class="menu-title-text">Programming Languages Group  – University of Freiburg</span>
+                        <a class="menu-logo" href="../../../../index.html" title="Programming Languages Group  – University of Freiburg">
+                            <img class="logo-light" src="../../../../img/proglang-logo-light.svg" alt="progλang">
+                            <img class="logo-dark" src="../../../../img/proglang-logo-dark.svg" alt="progλang">
+                        </a>
+                        <span class="menu-subtitle">Programming Languages Group · University of Freiburg</span>
+                    </h1>
+
+
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="eidp---woche-1"><a class="header" href="#eidp---woche-1">EidP - Woche 1</a></h1>
+<p><strong>Themen:</strong> Grundlagen &amp; Erste Schritte in Python</p>
+<hr>
+<h2 id="frage-1--einfachauswahl"><a class="header" href="#frage-1--einfachauswahl">Frage 1 · Einfachauswahl</a></h2>
+<p><strong>Was bedeutet Präzision bei einem Algorithmus?</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Die Bedeutung jedes Schritts ist eindeutig festgelegt.</li>
+<li><input disabled="" type="checkbox"> Jeder Schritt ist ausführbar.</li>
+<li><input disabled="" type="checkbox"> Die Vorschrift ist ein endlicher Text.</li>
+<li><input disabled="" type="checkbox"> Die Berechnung endet nach endlich vielen Schritten.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Die Bedeutung jedes Schritts ist eindeutig festgelegt.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Präzision verlangt eine eindeutige Bedeutung jedes einzelnen Schritts.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-2--einfachauswahl"><a class="header" href="#frage-2--einfachauswahl">Frage 2 · Einfachauswahl</a></h2>
+<p><strong>Welche Anweisung verletzt die Effektivität eines Algorithmus?</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Addiere zwei ganze Zahlen.</li>
+<li><input disabled="" type="checkbox"> Vergleiche zwei ganze Zahlen.</li>
+<li><input disabled="" type="checkbox"> Teile eine Zahl durch Unendlich.</li>
+<li><input disabled="" type="checkbox"> Multipliziere zwei Gleitkomma-Zahlen.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Teile eine Zahl durch Unendlich.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Im hier verwendeten elementaren Zahlenbereich ist Unendlich keine Zahl, durch die eine Division ausgeführt werden kann. Die anderen genannten Schritte sind ausführbar.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-3--wahr-oder-falsch"><a class="header" href="#frage-3--wahr-oder-falsch">Frage 3 · Wahr oder falsch</a></h2>
+<p><strong>Eine Vorschrift mit endlich langem Text erfüllt automatisch auch die Eigenschaft Terminierung.</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Wahr</li>
+<li><input disabled="" type="checkbox"> Falsch</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Falsch</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Ein endlicher Beschreibungstext garantiert keine endliche Ausführung. Statische Finitheit und Terminierung sind verschiedene Eigenschaften.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-4--einfachauswahl"><a class="header" href="#frage-4--einfachauswahl">Frage 4 · Einfachauswahl</a></h2>
+<p><strong>Welche Aussage über diesen Algorithmus stimmt?</strong></p>
+<pre><code class="language-python">Eingabe: eine ganze Zahl.
+Wähle bei jeder Ausführung frei einen Rechenweg:
+A: Addiere die Zahl zu sich selbst.
+B: Multipliziere die Zahl mit 2.
+Gib ausschließlich das Rechenergebnis aus.
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> Determinismus und Determiniertheit sind erfüllt.</li>
+<li><input disabled="" type="checkbox"> Determiniertheit ist erfüllt, Determinismus nicht.</li>
+<li><input disabled="" type="checkbox"> Determinismus ist erfüllt, Determiniertheit nicht.</li>
+<li><input disabled="" type="checkbox"> Weder Determinismus noch Determiniertheit sind erfüllt.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Determiniertheit ist erfüllt, Determinismus nicht.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Beide Rechenwege liefern für jede ganze Eingabezahl das Doppelte. Daher ist Determiniertheit erfüllt. Da der nächste Rechenweg frei gewählt werden kann, ist Determinismus nicht erfüllt.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-5--einfachauswahl"><a class="header" href="#frage-5--einfachauswahl">Frage 5 · Einfachauswahl</a></h2>
+<p><strong>Erlaubt sind ganze Zahlen ab 0. Ein Verfahren endet nur für positive Eingaben. Erfüllt es Terminierung?</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Ja, weil es für beliebig viele Eingaben endet.</li>
+<li><input disabled="" type="checkbox"> Ja, weil die Eingabe 0 keine positive Zahl ist.</li>
+<li><input disabled="" type="checkbox"> Ja, sofern jeder einzelne Schritt ausführbar ist.</li>
+<li><input disabled="" type="checkbox"> Nein, weil es für die erlaubte Eingabe 0 nicht endet.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Nein, weil es für die erlaubte Eingabe 0 nicht endet.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> 0 ist eine erlaubte Eingabe. Da das Verfahren für 0 nicht endet, fehlt Terminierung für alle erlaubten Eingaben.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-6--einfachauswahl"><a class="header" href="#frage-6--einfachauswahl">Frage 6 · Einfachauswahl</a></h2>
+<p><strong>Was passiert beim Starten dieses Skripts?</strong></p>
+<pre><code class="language-python">print("Hallo"
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> Hallo wird ausgegeben.</li>
+<li><input disabled="" type="checkbox"> Eine Syntaxfehlermeldung erscheint.</li>
+<li><input disabled="" type="checkbox"> Der Nutzer kann den Code im Terminal vervollständigen!</li>
+<li><input disabled="" type="checkbox"> Die fehlende Klammer wird automatisch ergänzt.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Eine Syntaxfehlermeldung erscheint.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Die schließende Klammer fehlt. Beim Start als Skript erscheint ein SyntaxError, bevor eine Ausgabe entsteht. Es gibt keinen interaktiven Fortsetzungsprompt.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-7--wahr-oder-falsch"><a class="header" href="#frage-7--wahr-oder-falsch">Frage 7 · Wahr oder falsch</a></h2>
+<p><strong>Im Skriptmodus werden die Anweisungen aus einer Programmdatei ausgeführt.</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Wahr</li>
+<li><input disabled="" type="checkbox"> Falsch</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Wahr</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Im Skriptmodus liest der Interpreter eine Programmdatei ein und führt sie aus.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-8--einfachauswahl"><a class="header" href="#frage-8--einfachauswahl">Frage 8 · Einfachauswahl</a></h2>
+<p><strong>Welche Ausgabe erzeugt dieser Code?</strong></p>
+<pre><code class="language-python">print("2 + 3")
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> 5</li>
+<li><input disabled="" type="checkbox"> 2 + 3</li>
+<li><input disabled="" type="checkbox"> “2 + 3”</li>
+<li><input disabled="" type="checkbox"> 23</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>2 + 3</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Der Ausdruck in Anführungszeichen ist Text und wird ohne die umschließenden Anführungszeichen ausgegeben.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-9--einfachauswahl"><a class="header" href="#frage-9--einfachauswahl">Frage 9 · Einfachauswahl</a></h2>
+<p><strong>Welche Ausgabe erzeugt dieser Code?</strong></p>
+<pre><code class="language-python">print("Ergebnis:", 4 + 7, 2 * 3)
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> Ergebnis:116</li>
+<li><input disabled="" type="checkbox"> Ergebnis: 17</li>
+<li><input disabled="" type="checkbox"> Ergebnis: 11 6</li>
+<li><input disabled="" type="checkbox"> Ergebnis: 4 + 7 2 * 3</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>Ergebnis: 11 6</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Die Ausdrücke ergeben 11 und 6; print trennt die Argumente durch Leerzeichen.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-10--einfachauswahl"><a class="header" href="#frage-10--einfachauswahl">Frage 10 · Einfachauswahl</a></h2>
+<p><strong>Wie viele Zeilen gibt dieser Code aus?</strong></p>
+<pre><code class="language-python">print("Hallo\nPython")
+print("!")
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> 1</li>
+<li><input disabled="" type="checkbox"> 2</li>
+<li><input disabled="" type="checkbox"> 3</li>
+<li><input disabled="" type="checkbox"> 4</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>3</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Der String enthält einen Zeilenumbruch zwischen Hallo und Python. Das zweite print schreibt ! in die dritte Zeile.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-11--einfachauswahl"><a class="header" href="#frage-11--einfachauswahl">Frage 11 · Einfachauswahl</a></h2>
+<p><strong>Wie viele Leerzeilen stehen in der Ausgabe zwischen A und B?</strong></p>
+<pre><code class="language-python">print("A\n\n")
+print("\nB")
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> 1</li>
+<li><input disabled="" type="checkbox"> 2</li>
+<li><input disabled="" type="checkbox"> 3</li>
+<li><input disabled="" type="checkbox"> 4</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>3</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Zwischen A und B stehen vier Zeilenumbrüche: zwei im ersten String, einer durch das erste print und einer am Anfang des zweiten Strings. Das ergibt drei Leerzeilen.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-12--einfachauswahl"><a class="header" href="#frage-12--einfachauswahl">Frage 12 · Einfachauswahl</a></h2>
+<p><strong>Was passiert beim Ausführen dieses Codes?</strong></p>
+<pre><code class="language-python">print(--++-+-+13 * 1)
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> Eine Fehlermeldung erscheint.</li>
+<li><input disabled="" type="checkbox"> 13 wird ausgegeben.</li>
+<li><input disabled="" type="checkbox"> -13 wird ausgegeben.</li>
+<li><input disabled="" type="checkbox"> 1 wird ausgegeben.</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>13 wird ausgegeben.</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Mehrere unäre Plus- und Minuszeichen sind gültig. Vier Minuszeichen wechseln das Vorzeichen viermal; Pluszeichen ändern den Wert nicht. Die Ausgabe ist 13.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-13--einfachauswahl"><a class="header" href="#frage-13--einfachauswahl">Frage 13 · Einfachauswahl</a></h2>
+<p><strong>Welche Ausgabe erzeugt dieser Code?</strong></p>
+<pre><code class="language-python">print(10 // -3)
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> -3</li>
+<li><input disabled="" type="checkbox"> 3</li>
+<li><input disabled="" type="checkbox"> -4</li>
+<li><input disabled="" type="checkbox"> -3.3333333333333335</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>-4</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> 10 / -3 ist ungefähr -3,3333. // rundet nach unten in Richtung minus unendlich, daher ist das Ergebnis -4.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-14--einfachauswahl"><a class="header" href="#frage-14--einfachauswahl">Frage 14 · Einfachauswahl</a></h2>
+<p><strong>Welche Ausgabe erzeugt dieser Code?</strong></p>
+<pre><code class="language-python">print(583 // 10 % 10)
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> 58</li>
+<li><input disabled="" type="checkbox"> 3</li>
+<li><input disabled="" type="checkbox"> 0</li>
+<li><input disabled="" type="checkbox"> 8</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>8</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Die Operatoren // und % werden hier von links nach rechts ausgewertet: 583 // 10 ergibt 58, und 58 % 10 ergibt 8.</p>
+</blockquote>
+</details>
+<hr>
+<h2 id="frage-15--einfachauswahl"><a class="header" href="#frage-15--einfachauswahl">Frage 15 · Einfachauswahl</a></h2>
+<p><strong>Welche Ausgabe erzeugt dieser Code?</strong></p>
+<pre><code class="language-python">print(2 ** 3 * 2 + 1)
+</code></pre>
+<ul>
+<li><input disabled="" type="checkbox"> 17</li>
+<li><input disabled="" type="checkbox"> 13</li>
+<li><input disabled="" type="checkbox"> 65</li>
+<li><input disabled="" type="checkbox"> 16</li>
+</ul>
+<details>
+<summary><strong>Richtige Antwort:</strong></summary>
+<ul>
+<li>17</li>
+</ul>
+<blockquote class="blockquote-tag blockquote-tag-tip">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p>
+<p><strong>Erklärung:</strong> Potenzieren geht vor Multiplikation, diese vor Addition: 2 ** 3 = 8, dann 8 * 2 = 16 und 16 + 1 = 17.</p>
+</blockquote>
+</details>
+
+                    </main>
+
+                </div>
+            </div>
+
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../../../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../../../../mark-09e88c2c.min.js"></script>
+        <script src="../../../../searcher-c2a407aa.js"></script>
+
+        <script src="../../../../clipboard-1626706a.min.js"></script>
+        <script src="../../../../highlight-1036bc7d.js"></script>
+        <script src="../../../../book-b558e583.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+        <script src="../../../../mermaid.min.js"></script>
+        <script>
+            (function () {
+                var blocks = document.querySelectorAll('pre > code.language-mermaid');
+                if (!blocks.length) return;
+                blocks.forEach(function (code) {
+                    var div = document.createElement('div');
+                    div.className = 'mermaid';
+                    div.textContent = code.textContent;
+                    code.parentNode.replaceWith(div);
+                });
+                var dark = ['navy', 'coal', 'ayu', 'unidark', 'univerydark'].some(function (t) {
+                    return document.documentElement.classList.contains(t);
+                });
+                mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default', flowchart: { useMaxWidth: false } });
+                mermaid.run().then(function () {
+                    document.querySelectorAll('div.mermaid').forEach(function (div) {
+                        var svg = div.querySelector('svg');
+                        if (!svg) return;
+                        var home = svg.viewBox.baseVal;
+                        var full = { x: home.x, y: home.y, w: home.width, h: home.height };
+                        var v = Object.assign({}, full);
+                        div.style.cssText = 'overflow:hidden;border:1px solid var(--quote-border);border-radius:4px;cursor:grab;touch-action:none';
+                        svg.removeAttribute('height');
+                        svg.style.cssText = 'display:block;width:100%;max-width:none;height:min(85vh,' + (div.clientWidth * full.h / full.w) + 'px)';
+                        svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+                        function apply() { svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h); }
+                        function reset() { v = Object.assign({}, full); apply(); }
+                        function zoomAt(f, cx, cy) {
+                            var r = svg.getBoundingClientRect();
+                            var s0 = Math.min(r.width / v.w, r.height / v.h);
+                            var ox = r.left + (r.width - v.w * s0) / 2, oy = r.top + (r.height - v.h * s0) / 2;
+                            var px = v.x + (cx - ox) / s0, py = v.y + (cy - oy) / s0;
+                            var w = Math.max(full.w / 20, Math.min(full.w * 3, v.w / f));
+                            f = v.w / w;
+                            v = { x: px - (px - v.x) / f, y: py - (py - v.y) / f, w: w, h: v.h / f };
+                            apply();
+                        }
+                        div.addEventListener('wheel', function (e) {
+                            e.preventDefault();
+                            zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX, e.clientY);
+                        }, { passive: false });
+                        var drag = null;
+                        div.addEventListener('pointerdown', function (e) {
+                            drag = { x: e.clientX, y: e.clientY };
+                            div.setPointerCapture(e.pointerId);
+                            div.style.cursor = 'grabbing';
+                        });
+                        div.addEventListener('pointermove', function (e) {
+                            if (!drag) return;
+                            var r = svg.getBoundingClientRect();
+                            var s0 = Math.min(r.width / v.w, r.height / v.h);
+                            v.x -= (e.clientX - drag.x) / s0;
+                            v.y -= (e.clientY - drag.y) / s0;
+                            drag = { x: e.clientX, y: e.clientY };
+                            apply();
+                        });
+                        function end() { drag = null; div.style.cursor = 'grab'; }
+                        div.addEventListener('pointerup', end);
+                        div.addEventListener('pointercancel', end);
+                        div.addEventListener('dblclick', reset);
+                        var hint = document.createElement('p');
+                        hint.style.cssText = 'font-size:.8em;opacity:.7;margin:.4em 0 0';
+                        hint.textContent = 'Scroll to zoom, drag to pan, double-click to reset.';
+                        div.after(hint);
+                    });
+                });
+            })();
+        </script>
+    </body>
+</html>

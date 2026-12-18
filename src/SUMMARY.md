@@ -58,6 +58,7 @@
 - [Negation](teaching/26ss/eopl/negation.lagda.md)
 - [Abgabesystem für **Theoretische Informatik**](teaching/26ss/ti/abgabesystem/abgabesystem.md)
 - [Abgabesystem: Einführung in die Programmierung](teaching/26ws/eidp/abgabesystem/abgabesystem.md)
+- [EidP - Woche 1](teaching/26ws/eidp/quizzes/quiz01.md)
 - [Abgaberegeln zu den Übungen](teaching/26ws/eidp/rules.md)
 - [Setup Guide: Einführung in die Programmierung](teaching/26ws/eidp/setup/setup.md)
 - [Leonardo Mieschendahl](team/mieschendahl.md)
