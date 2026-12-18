@@ -8,18 +8,18 @@
 
 **Was bedeutet Präzision bei einem Algorithmus?**
 
-- [ ] Die Bedeutung jedes Schritts ist eindeutig festgelegt.
-- [ ] Jeder Schritt ist ausführbar.
-- [ ] Die Vorschrift ist ein endlicher Text.
-- [ ] Die Berechnung endet nach endlich vielen Schritten.
+**[A]** Die Bedeutung jedes Schritts ist eindeutig festgelegt.  
+**[B]** Jeder Schritt ist ausführbar.  
+**[C]** Die Vorschrift ist ein endlicher Text.  
+**[D]** Die Berechnung endet nach endlich vielen Schritten.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Die Bedeutung jedes Schritts ist eindeutig festgelegt.
+**[A]**  
 
 > [!TIP]
-> **Erklärung:** Präzision verlangt eine eindeutige Bedeutung jedes einzelnen Schritts.
+> Präzision verlangt eine eindeutige Bedeutung jedes einzelnen Schritts.
 
 </details>
 
@@ -29,18 +29,18 @@
 
 **Welche Anweisung verletzt die Effektivität eines Algorithmus?**
 
-- [ ] Addiere zwei ganze Zahlen.
-- [ ] Vergleiche zwei ganze Zahlen.
-- [ ] Teile eine Zahl durch Unendlich.
-- [ ] Multipliziere zwei Gleitkomma-Zahlen.
+**[A]** Addiere zwei ganze Zahlen.  
+**[B]** Vergleiche zwei ganze Zahlen.  
+**[C]** Teile eine Zahl durch Unendlich.  
+**[D]** Multipliziere zwei Gleitkomma-Zahlen.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Teile eine Zahl durch Unendlich.
+**[C]**  
 
 > [!TIP]
-> **Erklärung:** Im hier verwendeten elementaren Zahlenbereich ist Unendlich keine Zahl, durch die eine Division ausgeführt werden kann. Die anderen genannten Schritte sind ausführbar.
+> Im hier verwendeten elementaren Zahlenbereich ist Unendlich keine Zahl, durch die eine Division ausgeführt werden kann. Die anderen genannten Schritte sind ausführbar.
 
 </details>
 
@@ -50,16 +50,16 @@
 
 **Eine Vorschrift mit endlich langem Text erfüllt automatisch auch die Eigenschaft Terminierung.**
 
-- [ ] Wahr
-- [ ] Falsch
+**[A]** Wahr  
+**[B]** Falsch  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Falsch
+**[B]**  
 
 > [!TIP]
-> **Erklärung:** Ein endlicher Beschreibungstext garantiert keine endliche Ausführung. Statische Finitheit und Terminierung sind verschiedene Eigenschaften.
+> Ein endlicher Beschreibungstext garantiert keine endliche Ausführung. Statische Finitheit und Terminierung sind verschiedene Eigenschaften.
 
 </details>
 
@@ -69,7 +69,7 @@
 
 **Welche Aussage über diesen Algorithmus stimmt?**
 
-```python
+```text
 Eingabe: eine ganze Zahl.
 Wähle bei jeder Ausführung frei einen Rechenweg:
 A: Addiere die Zahl zu sich selbst.
@@ -77,18 +77,18 @@ B: Multipliziere die Zahl mit 2.
 Gib ausschließlich das Rechenergebnis aus.
 ```
 
-- [ ] Determinismus und Determiniertheit sind erfüllt.
-- [ ] Determiniertheit ist erfüllt, Determinismus nicht.
-- [ ] Determinismus ist erfüllt, Determiniertheit nicht.
-- [ ] Weder Determinismus noch Determiniertheit sind erfüllt.
+**[A]** Determinismus und Determiniertheit sind erfüllt.  
+**[B]** Determiniertheit ist erfüllt, Determinismus nicht.  
+**[C]** Determinismus ist erfüllt, Determiniertheit nicht.  
+**[D]** Weder Determinismus noch Determiniertheit sind erfüllt.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Determiniertheit ist erfüllt, Determinismus nicht.
+**[B]**  
 
 > [!TIP]
-> **Erklärung:** Beide Rechenwege liefern für jede ganze Eingabezahl das Doppelte. Daher ist Determiniertheit erfüllt. Da der nächste Rechenweg frei gewählt werden kann, ist Determinismus nicht erfüllt.
+> Beide Rechenwege liefern für jede ganze Eingabezahl das Doppelte. Daher ist Determiniertheit erfüllt. Da der nächste Rechenweg frei gewählt werden kann, ist Determinismus nicht erfüllt.
 
 </details>
 
@@ -98,18 +98,18 @@ Gib ausschließlich das Rechenergebnis aus.
 
 **Erlaubt sind ganze Zahlen ab 0. Ein Verfahren endet nur für positive Eingaben. Erfüllt es Terminierung?**
 
-- [ ] Ja, weil es für beliebig viele Eingaben endet.
-- [ ] Ja, weil die Eingabe 0 keine positive Zahl ist.
-- [ ] Ja, sofern jeder einzelne Schritt ausführbar ist.
-- [ ] Nein, weil es für die erlaubte Eingabe 0 nicht endet.
+**[A]** Ja, weil es für beliebig viele Eingaben endet.  
+**[B]** Ja, weil die Eingabe 0 keine positive Zahl ist.  
+**[C]** Ja, sofern jeder einzelne Schritt ausführbar ist.  
+**[D]** Nein, weil es für die erlaubte Eingabe 0 nicht endet.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Nein, weil es für die erlaubte Eingabe 0 nicht endet.
+**[D]**  
 
 > [!TIP]
-> **Erklärung:** 0 ist eine erlaubte Eingabe. Da das Verfahren für 0 nicht endet, fehlt Terminierung für alle erlaubten Eingaben.
+> 0 ist eine erlaubte Eingabe. Da das Verfahren für 0 nicht endet, fehlt Terminierung für alle erlaubten Eingaben.
 
 </details>
 
@@ -123,18 +123,18 @@ Gib ausschließlich das Rechenergebnis aus.
 print("Hallo"
 ```
 
-- [ ] Hallo wird ausgegeben.
-- [ ] Eine Syntaxfehlermeldung erscheint.
-- [ ] Der Nutzer kann den Code im Terminal vervollständigen!
-- [ ] Die fehlende Klammer wird automatisch ergänzt.
+**[A]** `Hallo` wird ausgegeben.  
+**[B]** Eine Syntaxfehlermeldung erscheint.  
+**[C]** Der Nutzer kann den Code im Terminal vervollständigen!  
+**[D]** Die fehlende Klammer wird automatisch ergänzt.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Eine Syntaxfehlermeldung erscheint.
+**[B]**  
 
 > [!TIP]
-> **Erklärung:** Die schließende Klammer fehlt. Beim Start als Skript erscheint ein SyntaxError, bevor eine Ausgabe entsteht. Es gibt keinen interaktiven Fortsetzungsprompt.
+> Die schließende Klammer fehlt. Beim Start als Skript erscheint ein `SyntaxError`, bevor eine Ausgabe entsteht. Es gibt keinen interaktiven Fortsetzungsprompt.
 
 </details>
 
@@ -144,16 +144,16 @@ print("Hallo"
 
 **Im Skriptmodus werden die Anweisungen aus einer Programmdatei ausgeführt.**
 
-- [ ] Wahr
-- [ ] Falsch
+**[A]** Wahr  
+**[B]** Falsch  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Wahr
+**[A]**  
 
 > [!TIP]
-> **Erklärung:** Im Skriptmodus liest der Interpreter eine Programmdatei ein und führt sie aus.
+> Im Skriptmodus liest der Interpreter eine Programmdatei ein und führt sie aus.
 
 </details>
 
@@ -167,18 +167,18 @@ print("Hallo"
 print("2 + 3")
 ```
 
-- [ ] 5
-- [ ] 2 + 3
-- [ ] "2 + 3"
-- [ ] 23
+**[A]** `5`  
+**[B]** `2 + 3`  
+**[C]** `"2 + 3"`  
+**[D]** `23`  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 2 + 3
+**[B]**  
 
 > [!TIP]
-> **Erklärung:** Der Ausdruck in Anführungszeichen ist Text und wird ohne die umschließenden Anführungszeichen ausgegeben.
+> Der Ausdruck in Anführungszeichen ist Text und wird ohne die umschließenden Anführungszeichen ausgegeben.
 
 </details>
 
@@ -192,18 +192,18 @@ print("2 + 3")
 print("Ergebnis:", 4 + 7, 2 * 3)
 ```
 
-- [ ] Ergebnis:116
-- [ ] Ergebnis: 17
-- [ ] Ergebnis: 11 6
-- [ ] Ergebnis: 4 + 7 2 * 3
+**[A]** `Ergebnis:116`  
+**[B]** `Ergebnis: 17`  
+**[C]** `Ergebnis: 11 6`  
+**[D]** `Ergebnis: 4 + 7 2 * 3`  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- Ergebnis: 11 6
+**[C]**  
 
 > [!TIP]
-> **Erklärung:** Die Ausdrücke ergeben 11 und 6; print trennt die Argumente durch Leerzeichen.
+> Die Ausdrücke ergeben 11 und 6; `print` trennt die Argumente durch Leerzeichen.
 
 </details>
 
@@ -218,18 +218,18 @@ print("Hallo\nPython")
 print("!")
 ```
 
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 4
+**[A]** 1  
+**[B]** 2  
+**[C]** 3  
+**[D]** 4  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 3
+**[C]**  
 
 > [!TIP]
-> **Erklärung:** Der String enthält einen Zeilenumbruch zwischen Hallo und Python. Das zweite print schreibt ! in die dritte Zeile.
+> Der String enthält einen Zeilenumbruch zwischen `Hallo` und `Python`. Das zweite `print` schreibt `!` in die dritte Zeile.
 
 </details>
 
@@ -237,25 +237,25 @@ print("!")
 
 ## Frage 11 · Einfachauswahl
 
-**Wie viele Leerzeilen stehen in der Ausgabe zwischen A und B?**
+**Wie viele Leerzeilen stehen in der Ausgabe zwischen `A` und `B`?**
 
 ```python
 print("A\n\n")
 print("\nB")
 ```
 
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 4
+**[A]** 1  
+**[B]** 2  
+**[C]** 3  
+**[D]** 4  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 3
+**[C]**  
 
 > [!TIP]
-> **Erklärung:** Zwischen A und B stehen vier Zeilenumbrüche: zwei im ersten String, einer durch das erste print und einer am Anfang des zweiten Strings. Das ergibt drei Leerzeilen.
+> Zwischen `A` und `B` stehen vier Zeilenumbrüche: zwei im ersten String, einer durch das erste `print` und einer am Anfang des zweiten Strings. Das ergibt drei Leerzeilen.
 
 </details>
 
@@ -269,18 +269,18 @@ print("\nB")
 print(--++-+-+13 * 1)
 ```
 
-- [ ] Eine Fehlermeldung erscheint.
-- [ ] 13 wird ausgegeben.
-- [ ] -13 wird ausgegeben.
-- [ ] 1 wird ausgegeben.
+**[A]** Eine Fehlermeldung erscheint.  
+**[B]** `13` wird ausgegeben.  
+**[C]** `-13` wird ausgegeben.  
+**[D]** `1` wird ausgegeben.  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 13 wird ausgegeben.
+**[B]**  
 
 > [!TIP]
-> **Erklärung:** Mehrere unäre Plus- und Minuszeichen sind gültig. Vier Minuszeichen wechseln das Vorzeichen viermal; Pluszeichen ändern den Wert nicht. Die Ausgabe ist 13.
+> Mehrere unäre Plus- und Minuszeichen sind gültig. Vier Minuszeichen wechseln das Vorzeichen viermal; Pluszeichen ändern den Wert nicht. Die Ausgabe ist `13`.
 
 </details>
 
@@ -294,18 +294,18 @@ print(--++-+-+13 * 1)
 print(10 // -3)
 ```
 
-- [ ] -3
-- [ ] 3
-- [ ] -4
-- [ ] -3.3333333333333335
+**[A]** `-3`  
+**[B]** `3`  
+**[C]** `-4`  
+**[D]** `-3.3333333333333335`  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- -4
+**[C]**  
 
 > [!TIP]
-> **Erklärung:** 10 / -3 ist ungefähr -3,3333. // rundet nach unten in Richtung minus unendlich, daher ist das Ergebnis -4.
+> `10 / -3` ist ungefähr -3,3333. `//` rundet nach unten in Richtung minus unendlich, daher ist das Ergebnis -4.
 
 </details>
 
@@ -319,18 +319,18 @@ print(10 // -3)
 print(583 // 10 % 10)
 ```
 
-- [ ] 58
-- [ ] 3
-- [ ] 0
-- [ ] 8
+**[A]** `58`  
+**[B]** `3`  
+**[C]** `0`  
+**[D]** `8`  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 8
+**[D]**  
 
 > [!TIP]
-> **Erklärung:** Die Operatoren // und % werden hier von links nach rechts ausgewertet: 583 // 10 ergibt 58, und 58 % 10 ergibt 8.
+> Die Operatoren `//` und `%` werden hier von links nach rechts ausgewertet: `583 // 10` ergibt 58, und `58 % 10` ergibt 8.
 
 </details>
 
@@ -344,17 +344,17 @@ print(583 // 10 % 10)
 print(2 ** 3 * 2 + 1)
 ```
 
-- [ ] 17
-- [ ] 13
-- [ ] 65
-- [ ] 16
+**[A]** `17`  
+**[B]** `13`  
+**[C]** `65`  
+**[D]** `16`  
 
 <details>
-<summary><strong>Richtige Antwort:</strong></summary>
+<summary><strong>Antwort:</strong></summary>
 
-- 17
+**[A]**  
 
 > [!TIP]
-> **Erklärung:** Potenzieren geht vor Multiplikation, diese vor Addition: 2 ** 3 = 8, dann 8 * 2 = 16 und 16 + 1 = 17.
+> Potenzieren geht vor Multiplikation, diese vor Addition: `2 ** 3 = 8`, dann `8 * 2 = 16` und `16 + 1 = 17`.
 
 </details>
